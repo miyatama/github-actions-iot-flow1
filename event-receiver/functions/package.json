@@ -34,6 +34,7 @@
     "@tootallnate/once": ">=3.0.1",
     "websocket-driver": ">=0.8.3",
     "cross-spawn": ">=7.1.1",
-    "proxy-addr": ">=2.0.8"
+    "proxy-addr": ">=2.0.8",
+    "form-data": ">=2.5.6"
   }
 }
